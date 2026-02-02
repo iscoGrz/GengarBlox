@@ -1,0 +1,65 @@
+Este proyecto corresponde a un sistema de recompensas para comunidades de Discord, diseñado para fomentar la participación de los miembros y apoyar el mantenimiento del bot mediante monetización publicitaria opcional y transparente.
+
+Los usuarios pueden obtener puntos virtuales internos a través de distintas actividades dentro del servidor y, de manera voluntaria, mediante la interacción con ofertas publicitarias de terceros.
+
+🧠 ¿Cómo funciona el sistema?
+
+👤 Los usuarios interactúan con el bot dentro del servidor de Discord.
+
+🎯 De forma completamente opcional, los usuarios pueden acceder a ofertas publicitarias externas (encuestas, registros, instalaciones de aplicaciones, entre otras).
+
+✅ Tras completar correctamente una oferta válida, el sistema asigna puntos virtuales al usuario.
+
+🎁 Los puntos se utilizan exclusivamente dentro del ecosistema del bot.
+
+La participación es siempre voluntaria y los usuarios son informados antes de acceder a cualquier contenido de terceros.
+
+💠 Puntos y recompensas virtuales
+
+🔹 Todas las recompensas son puntos virtuales internos.
+
+🔹 Los puntos pueden utilizarse para:
+
+📊 Perfiles de usuario y tablas de clasificación
+
+🛒 Tiendas internas y objetos virtuales
+
+🏷️ Roles y beneficios dentro del servidor
+
+🎟️ Eventos, códigos y dinámicas comunitarias
+
+🚫 Los puntos no tienen valor monetario en el mundo real.
+
+💵 La plataforma no ofrece pagos en dinero real.
+
+🔍 Transparencia y buenas prácticas
+
+✔ Ningún usuario está obligado a completar ofertas.
+
+✔ El contenido publicitario es proporcionado por plataformas externas.
+
+✔ No se utilizan prácticas engañosas ni forzadas.
+
+✔ El sistema prioriza la claridad y la transparencia para los usuarios.
+
+🧩 Información de la plataforma
+
+🖥️ Tipo de plataforma: Bot de Discord con backend web
+
+👥 Audiencia: Miembros de una comunidad de Discord
+
+🚦 Fuente de tráfico: Comandos del bot y navegación interna
+
+🎁 Tipo de recompensa: Puntos virtuales internos
+
+🌎 Región: Global / Latinoamérica
+
+🎯 Propósito del proyecto
+
+El objetivo principal de este proyecto es:
+
+🚀 Incentivar la participación y actividad de la comunidad
+
+🎮 Ofrecer un sistema de recompensas opcional y controlado
+
+🛠️ Ayudar a cubrir los costos de desarrollo, hosting y mantenimiento del bot de Discord de forma ética y sostenible
